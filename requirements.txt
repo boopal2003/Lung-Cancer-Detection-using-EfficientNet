@@ -1,5 +1,5 @@
-streamlit
-tensorflow==2.11.0
+streamlit>=1.40
+tensorflow>=2.16   # the model was saved with Keras 3
 numpy
 Pillow
-requests
+gdown
